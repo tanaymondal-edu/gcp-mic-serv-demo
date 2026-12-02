@@ -27,3 +27,14 @@ pkg/
 release/wi-kubernetes-manifests.yaml
 vendor/
 gha-creds-*.json
+
+# Local & DevOps secrets / configs
+.env
+.env.*
+*.pem
+*.key
+kubeconfig*
+*.kubeconfig
+*.log
+*.retry
+GEMINI.md
